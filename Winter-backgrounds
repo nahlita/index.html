@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+       <h1>Winter- backgrounds</h1>
+       <nav>
+       <h5>- Content -</h5> 
+     <a href="#Mystical woods"> Mystical woods </a>
+       <br>
+       <a href="#Santa on his way">Santa on his way </a>
+       </nav>
+       <br> 
+     <a href="#Amsterdam in the snow"> Amsterdam in the snow </a>
+       <hr>
+       <br>
+       <h1 id="Mystical woods"></h1></h1><h3>Mysticalwoods</h3>
+       <img src="https://media.istockphoto.com/id/1395953838/vector/vintage-oil-painting-of-evergreens-in-a-snowy-field.jpg?s=612x612&w=0&k=20&c=-1uCq4525YqQXR171yCrNjm2j2ClYP6C6_I6r1n36g0=" width="30%">
+       <br>
+       <a href="https://www.wikipedia.org/">Link</a>
+    <h1 id="Santa on his way"></h1><h3>Santa on his way</h3>
+    <img scr=" >
+     <a href=" ">Link</a>
+    <h1 id="Amsterdam in the snow"></h1><h3>Amsterdam in the snow</h3>
+    <img scr=" ">
+    <a href=" "> Link</a>
+    <script src="script.js"></script>
+</body>
+</html>
